@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: auto;
+    /* background-color: antiquewhite; */
+}
+header{
+    padding: 15px 20px;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    background: linear-gradient(10deg,#F7A5A5,#F7A5A5);
+}
+nav{
+    display: flex;
+    gap: 10px;
+}
+
+nav a{
+    color: #000;
+    font-weight: bold;
+    font-size: 1rem;
+    text-decoration: none;
+    margin: 0 20;
+}
+
+nav a:hover{
+    color:aquamarine;
+    transform: scale(1.1);
+} 
+h1,p{
+    text-align: center;
+    margin-bottom: 15px;
+}
+    div h1:hover {
+        color: cyan;
+    }
+    div p:hover{
+        color: cyan;
+    }
+.content{
+    font-size: 20px;
+    padding: 10px;
+}
+mark{
+    font-size: 20px;
+    color: rgb(125, 91, 47);
+    background-color: #FEF3E2;
+}
+.card-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 70px;
+}
+.card{
+    padding: 10px;
+    background-color: #FFF0CE;
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    text-align: center;
+}
+.card img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.card h3{
+    padding: 10px;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+button{
+    background-color: #EBD9D1;
+    padding: 10px;
+    border-radius:10px;
+    border: none;
+    cursor: pointer;
+    margin: 15px;
+    font-weight: bold;
+}
+button:hover{
+    transform: scale(1.1);
+}
+
+   footer{
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(10deg,#F7A5A5,#F7A5A5);
+    font-size: 15px;
+    font-weight: bold;
+    padding: 15px 20px;
+}
+/* .foot-panel2{
+    background: linear-gradient(10deg,#F7A5A5,#F7A5A5);
+    color: rgb(3, 3, 3); */
+    /* height: 300px; */
+    /* display: flex; */
+    /* justify-content: space-evenly; */
+    /* border-top: 0.5px solid white; */
+    /* border-top: 2px solid black; */
+    /* margin-top: 50px; */
+    /* padding: 20px; */
+
+/* } */
+
